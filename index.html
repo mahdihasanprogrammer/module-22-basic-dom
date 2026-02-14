@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+   <section>
+     <h2 id="he">Hello DoM</h2>
+     <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+        <li>Routine</li>
+        
+     </ul>
+   </section>
+
+   <section>
+    <h1 id="food-title">foods heading</h1>
+    <ul id="container">
+      <li>Banana</li>
+      <li>Mango</li>
+      <li class="item">WaterMelon</li>
+      <li class="item">Lemon</li>
+      <li class="item">lichi</li>
+    </ul>
+   </section>
+
+   <section class="cloth">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, animi veritatis?<span>shirt</span> facere ullam vitae quas ratione <span>Pant</span> obcaecati officiis!</p>
+
+    <h2>my name is <span>Hasan Rashidi</span></h2>
+   </section>
+
+
+
+   
+     <script src="hello.js"></script>
+     <script>
+       const collection =  document.getElementsByTagName('li');
+       console.log(collection)
+       
+       for(const item of collection){
+        console.log(item)
+       }
+       const n = document.getElementById('he')
+       console.log(n)
+
+       console.log(document.getElementById('food-title').innerHTML='<p>hello bangladesh</p>')
+       const item = document.getElementsByClassName('item');
+       const change =item[2].innerHTML='<div>our captain</div>';
+       item[1].innerHTML='<p>may our tom se peyar karo</p>'
+
+       
+       
+     </script>
+</body>
+</html>
